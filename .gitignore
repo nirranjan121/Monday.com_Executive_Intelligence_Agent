@@ -1,0 +1,26 @@
+# Node dependency folder
+node_modules/
+
+# Production build artifacts
+dist/
+
+# Raw dataset files
+*.xlsx
+*.xls
+*.csv
+deals_board.json
+work_orders_board.json
+
+# API tokens / private keys
+API.txt
+.env
+.env.local
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
